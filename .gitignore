@@ -1,0 +1,58 @@
+```gitignore
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Java
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+
+# Spring Boot
+application-local.properties
+application.properties
+
+# Logs
+logs/
+*.log
+
+# PostgreSQL
+*.sql
+
+# Lombok
+lombok.config
+
+# Build
+build/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Node 
+node_modules/
+
+# Mac/Linux
+*.out
+
+# Coverage
+coverage/
+```
